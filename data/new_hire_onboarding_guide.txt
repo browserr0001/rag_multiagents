@@ -1,0 +1,20 @@
+New Hire Onboarding Guide
+
+On day one, new hires receive their laptop and accounts are provisioned
+automatically via the identity provider once HR marks the hire as active in
+the HRIS. Access to the CRM, data warehouse, and internal tools is granted
+based on the employee's role and team, following the least-privilege
+principle -- additional access must be requested separately through the
+IT Service Desk.
+
+New hires complete mandatory compliance training (security awareness, data
+privacy, code of conduct) within their first 10 business days. Managers are
+notified automatically if training is not completed by the deadline.
+
+Each new hire is assigned an onboarding buddy from their team for the first
+30 days, distinct from their manager, to answer day-to-day questions and
+help navigate internal tools and processes.
+
+The 30-60-90 day check-in cadence is standard: a 30-day check-in with the
+manager to review ramp-up progress, a 60-day check-in to set initial goals,
+and a 90-day check-in that includes a formal performance and fit review.

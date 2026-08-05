@@ -1,0 +1,18 @@
+chromadb>=1.5
+langgraph>=1.2
+scikit-learn>=1.8
+numpy>=2.0
+
+# Optional, only needed if you want real LLM-generated (rather than
+# extractive) synthesis. Set ANTHROPIC_API_KEY in your environment to
+# enable this path automatically -- no code changes required.
+anthropic>=0.40
+
+# Optional, only needed if you swap LSAEmbeddingFunction for
+# SentenceTransformerEmbeddingFunction in embeddings.py for real neural
+# embeddings instead of TF-IDF + LSA (recommended once you have unrestricted
+# network access to download the model weights).
+# sentence-transformers>=3.0
+
+# Optional, only needed to render the ASCII graph diagram in rag_graph.py.
+grandalf>=0.8

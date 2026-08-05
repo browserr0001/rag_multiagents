@@ -1,0 +1,20 @@
+IT Security Policy
+
+All company laptops must have full-disk encryption enabled and a screen lock
+that activates after five minutes of inactivity. Multi-factor authentication
+(MFA) is required for all systems that touch customer data, including the
+CRM, the data warehouse, and the internal admin console.
+
+Employees must not install unapproved software on company devices. Requests
+for new software should go through the IT Service Desk, which reviews each
+request against the approved vendor list within three business days.
+
+Any suspected phishing email should be forwarded to security@company.com and
+must not be clicked, forwarded to colleagues, or replied to. The security
+team investigates all reports within one business day and will notify the
+reporting employee of the outcome.
+
+Data classification: documents are labeled Public, Internal, Confidential,
+or Restricted. Confidential and Restricted documents may not be stored on
+personal devices or personal cloud storage accounts under any circumstance.
+Violations are reported to the employee's manager and to HR.

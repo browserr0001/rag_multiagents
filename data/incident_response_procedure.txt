@@ -1,0 +1,21 @@
+Incident Response Procedure
+
+Any employee who suspects a security incident (data breach, ransomware,
+unauthorized access, lost device containing company data) must report it
+immediately to the Security Operations Center via the #security-incidents
+Slack channel or by calling the 24/7 security hotline.
+
+Severity levels: SEV-1 (active data exfiltration or customer-facing outage),
+SEV-2 (contained breach with no confirmed data loss), SEV-3 (policy
+violation with low risk, such as a lost badge). SEV-1 incidents require the
+Incident Commander to notify the executive team within 30 minutes of
+confirmation.
+
+The incident response team follows four phases: Identification, Containment,
+Eradication, and Recovery, followed by a blameless post-incident review
+within five business days. Post-incident reviews are documented and shared
+with the engineering organization to prevent recurrence.
+
+Legal and Communications must be looped in on any SEV-1 or SEV-2 incident
+before any external communication is sent, including to affected customers
+or regulators, due to potential breach-notification obligations.
