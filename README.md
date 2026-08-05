@@ -1,4 +1,4 @@
-# Enterprise Knowledge Base Assistant — Multi-Agent RAG Demo
+# Enterprise Knowledge Base Assistant — Multi-Agent RAG 
 
 A small, fully working project built to close a specific, honest gap: prior
 resume versions used the *words* "RAG," "vector database," and "multi-agent"
